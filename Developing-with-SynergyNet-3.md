@@ -3,6 +3,7 @@ SynergyNet 3 is a complete refactor of the previous versions of SynergyNet.  The
 ## Basic Project Setup
 
 You'll need:
+
 1. [Maven installed](http://maven.apache.org/)
 2. An IDE with the ability to connect to this github repository, such as [Eclipse](http://www.eclipse.org/) (Eclipse IDE for java developers is recommended)
 3. A maven plugin for your IDE, such as [the Sonatype maven plugin for Eclipse](http://eclipse.org/m2e/)
