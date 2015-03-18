@@ -22,7 +22,7 @@ After basic project setup, for each SynergyNet project with _web_ in its name en
 
 Before running a web project click the GWT Compile Project button (this should be an icon in Eclipse showing a red box with G on it) and compile to ensure the project is up to date and compatible with separate browsers. 
 
-You will need to install OpenFire and and set it up with several users and groups (see the [Example OpenFire Setup page]()).
+You will need to install OpenFire and and set it up with several users and groups (see the [Example OpenFire Setup page](https://github.com/synergynet/synergynet3/wiki/Example-OpenFire-Setup-for-SynergyNet-3)).
 
 
 ## Running a SynergyNet3 project
