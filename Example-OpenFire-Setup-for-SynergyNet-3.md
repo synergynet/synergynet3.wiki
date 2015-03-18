@@ -22,7 +22,7 @@ Create a user for each device:
 These identify what kind of device each user is:
 
    * multiplicitydevices
-    * This should contain all users who are part of the !SynergyNet network;  
+    * This should contain all users who are part of the SynergyNet network;  
      * red, blue, green, yellow, teacherconsole and projector1
     * This group should have `Enable contact list group sharing` selected with the contact list group name of `multiplicitydevices`.
     * Ensure `Share group with additional users` is ticked and select `All users` below.
