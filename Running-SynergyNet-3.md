@@ -6,7 +6,7 @@
 
 Before running any SynergyNet 3 applications which use networking you must first ensure [OpenFire](http://www.igniterealtime.org/projects/openfire/) is installed and configured appropriately (see the [Example OpenFire Setup page]()).  
 
-To utilise SynergyNet3's web interface you must use the Web directory contained in the [SynergyNet 3 archive](https://github.com/synergynet/synergynet3/releases/tag/v1.0) and deploy it as a web service using [these instructions]().  Running the web-interface may be easier using a [development build]().
+To utilise SynergyNet3's web interface you must use the Web directory contained in the [SynergyNet 3 archive](https://github.com/synergynet/synergynet3/releases/tag/v1.0) and deploy it as a web service using [these instructions]().  Running the web-interface may be easier using a [development build](https://github.com/synergynet/synergynet3/wiki/Developing-with-SynergyNet-3).
 
 
 ## Video Support
