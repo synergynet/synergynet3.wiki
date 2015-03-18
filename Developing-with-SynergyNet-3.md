@@ -1,5 +1,7 @@
 SynergyNet 3 is a complete refactor of the previous versions of SynergyNet.  The project uses maven to organise the libraries used by its sub-projects.  This implementation utilises 3rd party libraries such as the google web toolkit and hazelcast to allow for improved networking features.
 
+The artifactory that this project relies on is hosted on a private server, this means it may become unavailable in the future.  If this occurs, or you wish to use a simpler setup for development, try [SynergyNet 3.1](https://github.com/synergynet/synergynet3.1)
+
 ## Basic Project Setup
 
 You'll need:
