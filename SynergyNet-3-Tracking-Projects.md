@@ -3,7 +3,6 @@ These instructions relate to the SynergyNet projects which utilise the Kinect fo
 To enable this project to compile and run correctly you must have OpenNI, the SensorKinect Driver and NITE installed.  To install these packages and setup the Kinect to use them follow these instructions:
 
 ----
-Before running either the [compiled version](http://code.google.com/p/hands-to-tuio-java/downloads/detail?name=HandsTUIO.zip) in the downloads or the development build you must have OpenNI, the SensorKinect Driver and NITE installed.
 
 # Setting up OpenNI, Primesense & NITE #
 
